@@ -1,6 +1,5 @@
 # 🚦 AI Traffic Intelligence Agent
 
-> **Amazon Nova AI Hackathon Submission**  
 > Multimodal urban traffic analysis powered by Amazon Bedrock + Amazon Nova
 
 [![Amazon Bedrock](https://img.shields.io/badge/Amazon-Bedrock-orange?logo=amazonaws)](https://aws.amazon.com/bedrock/)
@@ -246,14 +245,3 @@ Stream traffic optimization strategy (SSE).
 
 ---
 
-## 🏆 Hackathon Highlights
-
-- **Multimodal AI**: First-class use of Amazon Nova Pro's vision capabilities
-- **Streaming UX**: Real-time Nova Micro response streaming via SSE
-- **Structured Outputs**: Prompt-engineered JSON responses for reliable parsing
-- **Smart City Dashboard**: Professional data visualization with congestion gauge
-- **Environmental Angle**: CO2 and air quality impact integrated into analysis
-
----
-
-*Built for the Amazon Nova AI Hackathon · Powered by Amazon Bedrock*
